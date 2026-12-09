@@ -1,0 +1,8 @@
+config.h
+.env
+.DS_Store
+.venv/
+__pycache__/
+*.antigo
+dashboard/dados/bruto.csv
+docs/report.html
