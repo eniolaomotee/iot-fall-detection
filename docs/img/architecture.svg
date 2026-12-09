@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif" font-size="12.5">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <g stroke="#33415c" stroke-width="1.4">
+    <rect x="10" y="30" width="110" height="52" rx="7" fill="#f3f6fb"/>
+    <rect x="10" y="170" width="110" height="52" rx="7" fill="#f3f6fb"/>
+    <rect x="150" y="72" width="165" height="106" rx="7" fill="#e3ecf9"/>
+    <rect x="405" y="72" width="165" height="106" rx="7" fill="#fdf1dc"/>
+    <rect x="405" y="272" width="165" height="100" rx="7" fill="#e3ecf9"/>
+    <rect x="615" y="30" width="135" height="56" rx="7" fill="#f3f6fb"/>
+    <rect x="615" y="132" width="135" height="52" rx="7" fill="#f3f6fb"/>
+    <rect x="615" y="230" width="135" height="56" rx="7" fill="#f3f6fb"/>
+  </g>
+  <g fill="#1b2333" text-anchor="middle">
+    <text x="65" y="53" font-weight="bold" font-size="14">MPU6050</text><text x="65" y="70">accel + gyro</text>
+    <text x="65" y="193" font-weight="bold" font-size="14">OLED</text><text x="65" y="210">SSD1306</text>
+    <text x="232" y="97" font-weight="bold" font-size="15">Sampler node</text><text x="232" y="117">ESP32-S3</text><text x="232" y="135">100 Hz sampling</text><text x="232" y="151">calibration, display</text><text x="232" y="167">5 s backlog</text>
+    <text x="487" y="97" font-weight="bold" font-size="15">Broker</text><text x="487" y="117">ESP32, sMQTTBroker</text><text x="487" y="135">Wi-Fi AP "fall-broker"</text><text x="487" y="151">192.168.4.1 : 1883</text><text x="487" y="167">login required</text>
+    <text x="487" y="297" font-weight="bold" font-size="15">Logic node</text><text x="487" y="317">ESP32-S3</text><text x="487" y="335">state machine</text><text x="487" y="351">event numbering</text>
+    <text x="682" y="54" font-weight="bold" font-size="14">coletar.py</text><text x="682" y="72">MQTT subscriber</text>
+    <text x="682" y="155" font-weight="bold" font-size="14">CSV files</text><text x="682" y="172">messages, events</text>
+    <text x="682" y="254" font-weight="bold" font-size="14">painel.py</text><text x="682" y="272">Streamlit dashboard</text>
+  </g>
+  <g stroke="#33415c" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <path d="M120 62 L149 92"/>
+    <path d="M150 160 L121 190"/>
+    <path d="M315 105 L404 105"/>
+    <path d="M405 150 L316 150"/>
+    <path d="M465 178 L465 271"/>
+    <path d="M510 272 L510 179"/>
+    <path d="M570 105 L614 66"/>
+    <path d="M682 86 L682 131"/>
+    <path d="M682 184 L682 229"/>
+  </g>
+  <g fill="#33415c" font-size="11.5" text-anchor="middle">
+    <text x="128" y="70" text-anchor="start">I2C</text><text x="128" y="186" text-anchor="start">I2C</text>
+    <text x="360" y="84">raw, telemetry,</text><text x="360" y="98">status</text>
+    <text x="360" y="166">state</text>
+    <text x="458" y="229" text-anchor="end">raw</text>
+    <text x="517" y="229" text-anchor="start">state, event</text>
+    <text x="597" y="120" text-anchor="start" font-size="11">all except raw</text>
+  </g>
+  <text x="10" y="392" fill="#5a6577" font-size="11.5">Arrows between the boards and the laptop are MQTT over Wi-Fi.</text>
+</svg>

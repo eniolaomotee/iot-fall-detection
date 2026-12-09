@@ -1,0 +1,3 @@
+trial_id,date,session,set,condition,label,operator,drop_height_cm,surface,orientation,start_time,alert_raised,event_id,alerts_in_trial,notes
+T001,2026-12-10,S1,tuning,drop_onto_padding,fall,,30,foam,flat,,,,,
+T002,2026-12-10,S1,tuning,desk_bump,non_fall,,,,flat,,,,,

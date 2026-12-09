@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" font-family="Helvetica, Arial, sans-serif" font-size="16">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+  </defs>
+  <rect width="960" height="250" fill="#ffffff"/>
+  <g stroke="#33415c" stroke-width="1.5">
+    <rect x="30" y="90" width="150" height="56" rx="28" fill="#e6f4ea"/>
+    <rect x="280" y="90" width="150" height="56" rx="28" fill="#fdf1dc"/>
+    <rect x="530" y="90" width="150" height="56" rx="28" fill="#fdf1dc"/>
+    <rect x="780" y="90" width="150" height="56" rx="28" fill="#fbe3e1"/>
+  </g>
+  <g fill="#1b2333" text-anchor="middle" font-weight="bold">
+    <text x="105" y="123">NORMAL</text><text x="355" y="123">CANDIDATE</text><text x="605" y="123">VERIFY</text><text x="855" y="123">ALERT</text>
+  </g>
+  <g stroke="#33415c" stroke-width="1.5" fill="none" marker-end="url(#b)">
+    <path d="M180 118 L278 118"/>
+    <path d="M430 118 L528 118"/>
+    <path d="M680 118 L778 118"/>
+    <path d="M605 146 C605 215 105 215 105 148"/>
+    <path d="M855 90 C855 20 105 20 105 88"/>
+  </g>
+  <g fill="#33415c" font-size="14" text-anchor="middle">
+    <text x="229" y="108">magnitude</text><text x="229" y="136">&gt; 2.5 g</text>
+    <text x="479" y="108">after</text><text x="479" y="136">500 ms</text>
+    <text x="729" y="108">still for 80%</text><text x="729" y="136">of 2 s</text>
+    <text x="355" y="222">kept moving: candidate rejected</text>
+    <text x="480" y="32">cooldown of 5 s expires</text>
+  </g>
+</svg>
