@@ -3,7 +3,7 @@
 Technical report
 
 - **Course:** IoT and Connected Systems, M1, ECE Paris
-- **Team:** names and roles to be added
+- **Team:** Nicolas Cholin, Falguni Wadhwana, Booja Rashmi Raj Kumar Priya, Rafael Rocha Barbosa, Tekem Jules, Samuel Omotomi
 - **Date:** December 2026
 - **Hardware:** three ESP32 boards, MPU6050, SSD1306 OLED, Python dashboard
 
@@ -24,6 +24,17 @@ What works and is evidenced in this report:
 What is not yet measured: the labelled trial campaign with a confusion matrix, the latency distribution, and timed fault tests. Section 9 gives the protocol for them and section 9.2 reports the integration results we have. Appendix A lists every open item.
 
 Two deviations from the brief were approved by the instructor because no Raspberry Pi was available: the broker is an ESP32 running the sMQTTBroker library, and detection runs on a second ESP32. Their consequences are stated in sections 2.1 and 11.
+
+## Team and roles
+
+| Member | Responsibility |
+|---|---|
+| Nicolas Cholin | Sampler node firmware: 100 Hz acquisition, calibration, raw batches and telemetry |
+| Rafael Rocha Barbosa | Python dashboard and MQTT connection: collector, storage and Streamlit screen |
+| Samuel Omotomi | OLED display, I2C wiring and hardware bring-up |
+| Falguni Wadhwana | Broker ESP32: access point, MQTT accounts and authentication checks |
+| Booja Rashmi Raj Kumar Priya | Logic node: detection state machine and event publication |
+| Tekem Jules | Test protocol, fault tests and report |
 
 ## 1. Objective and scope
 
@@ -535,7 +546,6 @@ Mosquitto on a Raspberry Pi with topic permissions and TLS, a last-will offline 
 
 | Item | Section |
 |---|---|
-| Team names and roles on the cover | Cover |
 | Resting magnitude in two more orientations, raw plot of a drop | 5.3 |
 | Broker log with accepted and refused logins | 7.2, 9.6 |
 | Labelled trials, tuning and evaluation sets, confusion matrix and metrics | 9.3 |
